@@ -1,0 +1,14 @@
+php/db.php
+php/phpinfo.php
+php/diag.php
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+logs/
+tmp/
+vendor/
+composer.lock
+.env
